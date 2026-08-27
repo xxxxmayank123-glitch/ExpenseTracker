@@ -1,0 +1,71 @@
+/* Global Reset */
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  font-family:Arial, Helvetica, sans-serif;
+  background:#f5f7fb;
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+}
+
+/* Navbar */
+.navbar-brand{
+  letter-spacing:1px;
+}
+
+.nav-link{
+  transition:0.3s;
+}
+
+.nav-link:hover{
+  color:#FFD43B !important;
+  transform:translateY(-2px);
+}
+
+.navbar .btn{
+  width:45px;
+  height:45px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  transition:.3s;
+}
+
+.navbar .btn:hover{
+  transform:scale(1.1);
+}
+
+/* Cards */
+.card{
+  border:none;
+  border-radius:15px;
+  transition:.3s;
+}
+
+.card:hover{
+  transform:translateY(-5px);
+  box-shadow:0 10px 25px rgba(0,0,0,.15);
+}
+
+/* Buttons */
+.btn{
+  border-radius:10px;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar{
+  width:8px;
+}
+
+::-webkit-scrollbar-thumb{
+  background:#0d6efd;
+  border-radius:10px;
+}
+
+::-webkit-scrollbar-track{
+  background:#f1f1f1;
+}

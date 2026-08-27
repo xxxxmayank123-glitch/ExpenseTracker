@@ -1,0 +1,8 @@
+.dashboard-card{
+    transition:.3s;
+    border-radius:18px;
+}
+
+.dashboard-card:hover{
+    transform:translateY(-8px);
+}
